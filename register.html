@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IronForge Gym — Join Now">
+  <meta name="keywords" content="gym, membership, register, IronForge">
+  <meta name="author" content="IronForge Gym">
+  <title>IronForge | Join Now</title>
+  <!-- Favicon — Media Tag -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏋️</text></svg>">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><img src="https://imgs.search.brave.com/x_l5S8iV6bPtFime5jhmd1BRFEK9N7maqsGUwnZf-9s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMjE4/NDA5NjA5MS92ZWN0/b3Ivd2VpZ2h0bGlm/dGluZy1neW0tbG9n/by1kZXNpZ24uanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPUpl/VDVoWjZDUEhpaXhf/SkdaRnVETVFETENF/TlNXQ2c3aHBVcDFI/QnEtNmc9" alt="Your Logo" /></div>
+      FIT<span>ZONE</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="membership.html">Plans</a>
+      <a href="register.html" class="active">Join Now</a>
+      <a href="trainers.html">Trainers</a>
+      <a href="shop.html">Shop</a>
+    </div>
+  </nav>
+
+  <div class="form-page">
+    <div class="form-page-inner">
+      <div class="form-header">
+        <span class="label-tag">Get Started</span>
+        <h1 class="page-title">JOIN <span>FITZONE</span></h1>
+        <p>Fill in your details below and a team member will contact you within 24 hours to confirm your membership.</p>
+      </div>
+
+      <div class="form-card">
+        <form>
+          <div class="form-title">Personal Information</div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fname">First Name *</label>
+              <input
+                type="text"
+                id="fname"
+                name="first_name"
+                placeholder="John"
+                required
+              >
+            </div>
+            <div class="form-field">
+              <label for="lname">Last Name *</label>
+              <input
+                type="text"
+                id="lname"
+                name="last_name"
+                placeholder="Doe"
+                required
+              >
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="age">Age *</label>
+              <input
+                type="number"
+                id="age"
+                name="age"
+                placeholder="25"
+                min="16"
+                max="80"
+                required
+              >
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone Number *</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+91 98765 43210"
+                required
+              >
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="email">Email Address *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="john@example.com"
+              required
+            >
+          </div>
+          <div class="form-field">
+            <label>Gender *</label>
+            <div class="radio-group">
+              <div>
+                <input type="radio" id="male"   name="gender" value="male"   required>
+                <label for="male">♂ Male</label>
+              </div>
+              <div>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">♀ Female</label>
+              </div>
+              <div>
+                <input type="radio" id="other"  name="gender" value="other">
+                <label for="other">⚧ Other</label>
+              </div>
+            </div>
+          </div>
+          <div class="form-title" >Select Your Plan *</div>
+          <div class="plan-selector">
+            <div class="plan-tile">
+              <input type="radio" id="plan-basic"    name="plan" value="basic">
+              <label for="plan-basic">
+                <span class="tile-name">Basic</span>
+                <span class="tile-price">₹999 / mo</span>
+              </label>
+            </div>
+            <div class="plan-tile">
+              <input type="radio" id="plan-pro" name="plan" value="pro">
+              <label for="plan-pro">
+                <span class="tile-name">Pro</span>
+                <span class="tile-price">₹1999 / mo</span>
+              </label>
+            </div>
+            <div class="plan-tile">
+              <input type="radio" id="plan-premium"  name="plan" value="premium">
+              <label for="plan-premium">
+                <span class="tile-name">Premium</span>
+                <span class="tile-price">₹3499 / mo</span>
+              </label>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="experience">Experience Level</label>
+            <select id="experience" name="experience">
+              <option value="">— Choose level —</option>
+              <option value="beginner">Beginner (0-1 year)</option>
+              <option value="intermediate">Intermediate (1-3 years)</option>
+              <option value="advanced">Advanced (3+ years)</option>
+            </select>
+          </div>
+          <div class="checkbox-field">
+            <input
+              type="checkbox"
+              id="terms"
+              name="terms"
+              required
+            >
+            <label for="terms">
+              I agree to the
+              <a href="#">Terms of Service</a>
+              and
+              <a href="#">Privacy Policy</a>
+            </label>
+          </div>
+
+          <div class="checkbox-field">
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">
+              Send me workout tips and gym news by email
+            </label>
+          </div>
+          <div class="form-submit">
+            <button type="submit"> Submit </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon">🏋️</div>
+          FIT<span>ZONE</span>
+        </a>
+        <p>Forging champions since 2026.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="membership.html">Membership Plans</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="trainers.html">Trainers</a></li>
+          <li><a href="shop.html">Shop</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Sector 17, Chandigarh</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉️ hello@fitzone.in</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="register.js"></script>
+
+</body>
+</html>

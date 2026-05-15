@@ -1,0 +1,251 @@
+
+.form-page {
+    padding: 100px 40px 70px 40px;
+}
+
+.form-page-inner {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.form-header {
+    margin-bottom: 36px;
+}
+
+.form-header p {
+    font-size: 16px;
+    max-width: 500px;
+}
+
+.form-card {
+    background-color: #222222;
+    border: 1px solid #ff5500;
+    border-radius: 10px;
+    padding: 40px;
+}
+
+.form-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #ff5500;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #333333;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+}
+
+.form-field {
+    flex: 1;
+    min-width: 180px;
+    margin-bottom: 18px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #888888;
+    margin-bottom: 6px;
+}
+
+.form-field input[type="text"],
+.form-field input[type="number"],
+.form-field input[type="tel"],
+.form-field input[type="email"] {
+    width: 100%;
+    background-color: #2a2a2a;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    padding: 11px 13px;
+    color: #f0f0f0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 15px;
+}
+
+
+.form-field select {
+    width: 100%;
+    background-color: #2a2a2a;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    padding: 11px 13px;
+    color: #f0f0f0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.form-field textarea {
+    width: 100%;
+    background-color: #2a2a2a;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    padding: 11px 13px;
+    color: #f0f0f0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 15px;
+    min-height: 90px;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #ff5500;
+    background-color: #2d1a00;
+}
+
+.form-field input::placeholder, .form-field textarea::placeholder {
+    color: #555555;
+}
+
+.form-field select option {
+    background-color: #2a2a2a;
+}
+
+.radio-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.radio-group input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 16px;
+    background-color: #2a2a2a;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #cccccc;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.radio-group input[type="radio"]:checked + label {
+    border-color: #ff5500;
+    background-color: #2a1500;
+    color: #ff5500;
+}
+
+
+.checkbox-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.checkbox-field input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #ff5500;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.checkbox-field label {
+    font-size: 14px;
+    color: #cccccc;
+    cursor: pointer;
+}
+
+.checkbox-field label a {
+    color: #ff5500;
+    text-decoration: underline;
+}
+
+.plan-selector {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.plan-tile {
+    position: relative;
+    flex: 1;
+    min-width: 120px;
+}
+
+.plan-tile input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.plan-tile label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 10px;
+    background-color: #2a2a2a;
+    border: 1px solid #444444;
+    border-radius: 7px;
+    cursor: pointer;
+    text-align: center;
+    min-height: 70px;
+}
+
+.plan-tile input[type="radio"]:checked+label{
+    border-color: #ff5500;
+    background-color: #2a1500;
+}
+
+.tile-name  { font-size: 15px; font-weight: 700; text-transform: uppercase; color: #f0f0f0; }
+.tile-price { font-size: 13px; color: #ff5500; margin-top: 4px; }
+
+
+.form-submit {
+    margin-top: 24px;
+}
+
+.form-submit button[type="submit"] {
+    width: 100%;
+    background-color: #ff5500;
+    color: #ffffff;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.form-submit button[type="submit"]:hover {
+    background-color: #cc4400;
+}
+
+.form-note {
+    font-size: 12px;
+    color: #777777;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
